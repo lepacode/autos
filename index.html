@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>AutoPrime - Concesionaria Premium</title>
+
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__slider" id="headerSlider">
+            <div class="header__slide header__slide--active">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1600&q=80" alt="Auto deportivo"
+                    loading="eager">
+            </div>
+            <div class="header__slide">
+                <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&q=80" alt="SUV premium"
+                    loading="lazy">
+            </div>
+            <div class="header__slide">
+                <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80" alt="Berlina elegante"
+                    loading="lazy">
+            </div>
+            <div class="header__slide">
+                <img src="https://images.unsplash.com/photo-1619682817481-e994891cd1f5?w=800&q=80" alt="Camioneta"
+                    loading="lazy">
+            </div>
+        </div>
+
+        <div class="header__overlay"></div>
+
+        <nav class="header__nav">
+            <div class="header__logo">
+                <div class="header__logoicon">AP</div>
+                <div class="header__logotext">Auto<span>Prime</span></div>
+            </div>
+
+            <ul class="header__menu">
+                <li class="header__menuitem"><a href="#inicio">Inicio</a></li>
+                <li class="header__menuitem"><a href="#categorias">Categorias</a></li>
+                <li class="header__menuitem"><a href="#vehiculos">Vehiculos</a></li>
+                <li class="header__menuitem"><a href="#contacto">Contacto</a></li>
+            </ul>
+
+            <button class="header__hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+
+        <div class="header__mobilemenu" id="mobileMenu">
+            <ul class="header__mobilelist">
+                <li class="header__mobileitem"><a href="#inicio">Inicio</a></li>
+                <li class="header__mobileitem"><a href="#categorias">Categorias</a></li>
+                <li class="header__mobileitem"><a href="#vehiculos">Vehiculos</a></li>
+                <li class="header__mobileitem"><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+
+        <div class="header__content">
+            <p class="header__tagline">Concesionaria Premium</p>
+            <h1 class="header__title">Encontra tu proximo <span class="highlight">vehiculo ideal</span></h1>
+            <p class="header__subtitle">Amplia variedad de autos nuevos y usados seleccionados con los mas altos
+                estandares de calidad para vos.</p>
+            <a href="#sobre-nosotros" class="header__cta">
+                Conoce nuestra concesionaria
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M5 12l7 7 7-7" />
+                </svg>
+            </a>
+        </div>
+
+        <div class="header__scroll">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M7 13l5 5 5-5M7 7l5 5 5-5" />
+            </svg>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- ============================================================
+             SECTION SOBRE NOSOTROS
+             ============================================================ -->
+        <section class="nosotros" id="sobre-nosotros">
+            <div class="nosotros__container">
+                <div class="nosotros__content fade_in">
+                    <div class="nosotros__text-side">
+                        <span class="nosotros__tag">Trayectoria y Confianza</span>
+                        <h2 class="nosotros__titulo">Sobre Nosotros</h2>
+                        <p class="nosotros__destacado">Pasión por los fierros, compromiso con las familias.</p>
+                        <p class="nosotros__descripcion">
+                            Con más de 15 años de trayectoria en el mercado automotor, en <strong>AutoPrime</strong> nos
+                            dedicamos a hacer realidad el sueño del 0km. Contamos con un salón de ventas exclusivo en
+                            San Miguel de Tucumán donde brindamos asesoramiento personalizado, financiación a medida y
+                            una amplia flota de vehículos seleccionados.
+                        </p>
+                        <p class="nosotros__descripcion">
+                            Nuestra prioridad es la transparencia y la satisfacción de cada cliente que confía en
+                            nosotros para su próxima inversión. No solo vendemos autos, acompañamos sueños.
+                        </p>
+                        
+                        <div class="nosotros__stats">
+                            <div class="nosotros__stat">
+                                <span class="nosotros__stat-num" data-val="15">+0</span>
+                                <span class="nosotros__stat-txt">Años de experiencia</span>
+                            </div>
+                            <div class="nosotros__stat">
+                                <span class="nosotros__stat-num" data-val="500">+0</span>
+                                <span class="nosotros__stat-txt">Entregas exitosas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories" id="categorias">
+            <div class="categories__header fade_in">
+                <p class="categories__label">Explora por tipo</p>
+                <h2 class="categories__title">Categorias disponibles</h2>
+            </div>
+
+            <div class="categories__grid">
+                <div class="categories__card fade_in" data-filter="todos">
+                    <div class="categories__top">
+                        <div class="categories__icon">
+                            <img src="assets/vectores/iconos/todo.svg" alt="Todo">
+                        </div>
+                        <p class="categories__name">Todo</p>
+                    </div>
+                    <p class="categories__count">10 disponibles</p>
+                </div>
+
+
+
+                <div class="categories__card fade_in" data-filter="pickup">
+                    <div class="categories__top">
+                        <div class="categories__icon">
+                            <img src="assets/vectores/iconos/pickup.svg" alt="Pickup">
+                        </div>
+                        <p class="categories__name">Pickup</p>
+                    </div>
+                    <p class="categories__count">4 disponibles</p>
+                </div>
+
+                <div class="categories__card fade_in" data-filter="suv">
+                    <div class="categories__top">
+                        <div class="categories__icon">
+                            <img src="assets/vectores/iconos/suv.svg" alt="SUV">
+                        </div>
+                        <p class="categories__name">SUV</p>
+                    </div>
+                    <p class="categories__count">2 disponibles</p>
+                </div>
+
+                <div class="categories__card fade_in" data-filter="hatchback">
+                    <div class="categories__top">
+                        <div class="categories__icon">
+                            <img src="assets/vectores/iconos/hatchback.svg" alt="Hatchback">
+                        </div>
+                        <p class="categories__name">Hatchback</p>
+                    </div>
+                    <p class="categories__count">2 disponibles</p>
+                </div>
+
+                <div class="categories__card fade_in" data-filter="sedan">
+                    <div class="categories__top">
+                        <div class="categories__icon">
+                            <img src="assets/vectores/iconos/sedan.svg" alt="Sedan">
+                        </div>
+                        <p class="categories__name">Sedan</p>
+                    </div>
+                    <p class="categories__count">2 disponibles</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="vehicles" id="vehiculos">
+            <!-- <div class="vehicles__header">
+                <div class="vehicles__titlewrap fade_in">
+                    <p class="vehicles__label">Nuestro stock</p>
+                    <h2 class="vehicles__title">Vehiculos destacados</h2>
+                </div>
+
+                <div class="vehicles__filters fade_in">
+                    <button class="vehicles__filter vehicles__filter--active" data-filter="todos">Todos</button>
+                    <button class="vehicles__filter" data-filter="autos">Autos</button>
+                    <button class="vehicles__filter" data-filter="camionetas">Camionetas</button>
+                    <button class="vehicles__filter" data-filter="suv">SUV</button>
+                    <button class="vehicles__filter" data-filter="hatchback">Hatchback</button>
+                    <button class="vehicles__filter" data-filter="sedan">Sedan</button>
+                </div>
+            </div> -->
+
+            <div class="vehicles__grid" id="vehiclesGrid"></div>
+        </section>
+
+
+
+        <!-- ============================================================
+     SECTION ÉXITO — CASOS DE ÉXITO CONCESIONARIA
+     Encapsulada, independiente, sin afectar el body.
+     Metodología BEM con doble guión bajo (__) para elementos
+     y modificadores. Mobile first. Sin librerías externas.
+     ============================================================ -->
+        <section class="exito" role="region" aria-label="Casos de éxito de clientes">
+            <div class="exito__wrapper">
+                <header class="exito__encabezado">
+                    <span class="exito__etiqueta">Casos de éxito</span>
+                    <h2 class="exito__titulo">Clientes que ya eligieron su 0km</h2>
+                    <p class="exito__subtitulo">Más de 500 familias argentinas ya se fueron manejando su nuevo auto.
+                        Estos son algunos de sus testimonios.</p>
+                </header>
+                <div class="exito__grid" id="js__exito__grid"></div>
+                <div class="exito__acciones" id="js__exito__acciones">
+                    <button class="exito__btn" id="js__exito__btn">
+                        <span class="exito__btn__texto">Ver más testimonios</span>
+                        <span class="exito__btn__icono" aria-hidden="true">
+                            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M2 5l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                    </button>
+                    <p class="exito__contador" id="js__exito__contador" aria-live="polite"></p>
+                </div>
+            </div>
+        </section>
+        <section class="ubicacion" id="ubicacion">
+            <div class="ubicacion__container">
+                <header class="ubicacion__header fade_in">
+                    <span class="ubicacion__tag">Visitanos</span>
+                    <h2 class="ubicacion__titulo">Nuestra Ubicación</h2>
+                </header>
+                <div class="ubicacion__content fade_in">
+                    <div class="ubicacion__map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.7836774362872!2d-65.23201422526417!3d-26.84683189045306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94225c78f534029d%3A0x9b3691fb4ba7b1ba!2sPje.%20Vieytes%201740%2C%20T4002BWL%20San%20Miguel%20de%20Tucum%C3%A1n%2C%20Tucum%C3%A1n!5e0!3m2!1ses-419!2sar!4v1775860940777!5m2!1ses-419!2sar"
+                            style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="ubicacion__info">
+                        <a href="https://maps.app.goo.gl/YourGoogleMapsLink" target="_blank" class="ubicacion__btn">
+                            <span>Ver ubicación en Google Maps</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION CONTACTO
+             ============================================================ -->
+        <section class="contacto" id="contacto">
+            <div class="contacto__container">
+                <div class="contacto__wrapper">
+                    <div class="contacto__form-side fade_in">
+                        <h2 class="contacto__titulo">Envianos tu consulta</h2>
+                        <p class="contacto__sub">Completá el formulario y un asesor se pondrá en contacto pronto.</p>
+
+                        <form class="contacto__form">
+                            <div class="contacto__group">
+                                <label for="nombre">Nombre completo</label>
+                                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre..." required>
+                            </div>
+                            <div class="contacto__group">
+                                <label for="consulta">Tu consulta</label>
+                                <textarea id="consulta" name="consulta" rows="4" placeholder="¿En qué podemos ayudarte?"
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="contacto__submit">
+                                <span>Enviar consulta</span>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="contacto__info-side fade_in">
+                        <div class="contacto__details">
+                            <h3 class="contacto__info-titulo">Datos de contacto</h3>
+
+                            <div class="contacto__item">
+                                <div class="contacto__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path
+                                            d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                        <polyline points="22,6 12,13 2,6" />
+                                    </svg>
+                                </div>
+                                <div class="contacto__text">
+                                    <span>Correo electrónico</span>
+                                    <p>lmgalluis@gmail.com</p>
+                                </div>
+                            </div>
+
+                            <div class="contacto__item">
+                                <div class="contacto__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                        <circle cx="12" cy="10" r="3" />
+                                    </svg>
+                                </div>
+                                <div class="contacto__text">
+                                    <span>Dirección</span>
+                                    <p>Pasaje Vieytes 1740, San Miguel de Tucumán</p>
+                                </div>
+                            </div>
+
+                            <div class="contacto__item">
+                                <div class="contacto__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path
+                                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                    </svg>
+                                </div>
+                                <div class="contacto__text">
+                                    <span>Teléfono</span>
+                                    <p>381 541 1429</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer__content">
+            <div class="footer__brand">
+                <div class="footer__logo">
+                    <div class="footer__logoicon">AP</div>
+                    <div class="footer__logotext">Auto<span>Prime</span></div>
+                </div>
+                <p class="footer__desc">Tu concesionaria de confianza. Vehiculos seleccionados con garantia y
+                    financiamiento.</p>
+                <div class="footer__socials">
+                    <a href="#" class="footer__social-link instagram" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="#" class="footer__social-link tiktok" aria-label="TikTok">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer__info">
+                <h4 class="footer__info-tit">Contacto</h4>
+                <p class="footer__info-item">Pasaje Vieytes 1740</p>
+                <p class="footer__info-item">San Miguel de Tucumán</p>
+                <p class="footer__info-item">lmgalluis@gmail.com</p>
+                <p class="footer__info-item">+54 381 541 1429</p>
+            </div>
+
+            <div class="footer__hours">
+                <h4 class="footer__info-tit">Horarios</h4>
+                <p class="footer__info-item">Lunes a Viernes: 9:00 - 19:00</p>
+                <p class="footer__info-item">Sabados: 9:00 - 14:00</p>
+                <p class="footer__info-item">Domingos: Cerrado</p>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <p class="footer__copy">© 2025 AutoPrime. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar">
+            <svg viewBox="0 0 24 24" fill="none">
+                <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+        </button>
+
+        <div class="lightbox__container">
+            <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Anterior">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M15 18l-6-6 6-6" />
+                </svg>
+            </button>
+
+            <div class="lightbox__slides" id="lightboxSlides"></div>
+
+            <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Siguiente">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M9 18l6-6-6-6" />
+                </svg>
+            </button>
+
+            <p class="lightbox__counter" id="lightboxCounter">1 / 4</p>
+        </div>
+    </div>
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
